@@ -66,6 +66,9 @@ yarn-error.log
 # testing
 /coverage
 
+# Claude Code — local/personal settings (shared settings.json is committed)
+.claude/settings.local.json
+
 # Yarn
 .yarn/*
 !.yarn/patches
